@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tatakae</string>
+    <string name="service_label">Tatakae Shield</string>
+    <string name="service_description">Covers the TikTok feed when no session is active, and covers other apps once they reach the limits you set. Reads which app and tab is on screen to do this. Nothing is recorded and nothing leaves the phone.</string>
+</resources>

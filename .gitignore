@@ -1,0 +1,11 @@
+.gradle/
+build/
+.kotlin/
+local.properties
+/fyp.xml
+/dms.xml
+app/src/test/resources/*.xml
+*.log
+/sync/data/
+/sync/inbox/
+__pycache__/

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">Sessions left, habits, streak and the next task.</string>
+    <string name="widget_no_task">No open tasks</string>
+    <string name="widget_label_feed">TIKTOK FEED</string>
+    <string name="widget_label_sessions">SESSIONS LEFT</string>
+    <string name="widget_label_habits">HABITS</string>
+    <string name="widget_label_streak">STREAK</string>
+    <string name="widget_label_next">NEXT</string>
+    <string name="widget_sample_status">Unlocked</string>
+    <string name="widget_sample_sessions" translatable="false">2/2</string>
+    <string name="widget_sample_habits" translatable="false">1/4</string>
+    <string name="widget_sample_streak" translatable="false">6</string>
+    <string name="widget_sample_task">Read 15 pages</string>
+    <string name="widget_sample_time" translatable="false">18:00</string>
+    <style name="WidgetMicro">
+        <item name="android:textColor">#969BA3</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <style name="WidgetValue">
+        <item name="android:textColor">#E8E6E1</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="WidgetStatus" parent="WidgetValue">
+        <item name="android:textSize">22sp</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+</resources>
